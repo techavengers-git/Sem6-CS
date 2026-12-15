@@ -1,0 +1,6 @@
+NAT - 10.0.2.15
+Bridge Adapter - 10.26.60.247
+Internal Network - fe80::7290:5908:c4aa:6315
+
+
+Windows - 10.26.73.187
